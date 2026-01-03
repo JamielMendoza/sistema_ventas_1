@@ -1,0 +1,1108 @@
+DEBUG - 2026-01-02 00:14:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:14:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:14:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:14:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:14:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:15:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:17:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:17:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:17:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:17:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:17:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:17:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:17:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:17:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:17:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:17:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:17:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:22:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:22:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:22:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:22:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:23:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:23:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:24:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:24:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:24:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:24:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:24:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:24:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:24:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:24:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:30:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:30:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:30:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-01-02 00:30:29 --> ErrorException: Undefined array key "clave"
+[Method: POST, Route: autenticar]
+in APPPATH\Controllers\Login.php on line 24.
+ 1 APPPATH\Controllers\Login.php(24): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "clave"', 'C:\\xampp\\htdocs\\sistema_ventas_1\\app\\Controllers\\Login.php', 24)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Login->autenticar()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-01-02 00:30:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-01-02 00:30:45 --> ErrorException: Undefined array key "clave"
+[Method: POST, Route: autenticar]
+in APPPATH\Controllers\Login.php on line 24.
+ 1 APPPATH\Controllers\Login.php(24): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "clave"', 'C:\\xampp\\htdocs\\sistema_ventas_1\\app\\Controllers\\Login.php', 24)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Login->autenticar()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-01-02 00:31:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:31:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:31:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:31:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:31:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:31:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:31:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:31:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:31:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:31:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:31:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:31:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:32:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:32:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:33:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:33:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:33:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:33:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:33:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:33:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:40:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:41:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:41:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:41:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:41:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:42:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:42:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:42:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:42:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:42:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:42:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:43:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:43:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:43:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:43:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:43:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:43:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:43:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:43:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:43:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:43:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:44:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:47:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:47:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:48:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:48:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:48:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:48:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:48:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:48:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:49:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:49:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:49:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:49:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:49:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:49:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:49:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:49:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:50:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:50:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:50:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:50:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:50:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:50:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:50:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:50:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:50:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:50:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:50:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:50:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 00:50:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 01:12:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-01-02 01:12:37 --> ErrorException: Cannot redeclare App\Controllers\Productos::guardar()
+[Method: GET, Route: productos]
+in APPPATH\Controllers\Productos.php on line 32.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-01-02 01:12:40 --> ErrorException: Cannot redeclare App\Controllers\Productos::guardar()
+[Method: GET, Route: productos]
+in APPPATH\Controllers\Productos.php on line 32.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+DEBUG - 2026-01-02 01:12:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 01:13:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-01-02 01:13:23 --> ErrorException: Cannot redeclare App\Controllers\Productos::guardar()
+[Method: GET, Route: productos]
+in APPPATH\Controllers\Productos.php on line 32.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-01-02 01:13:25 --> ErrorException: Cannot redeclare App\Controllers\Productos::guardar()
+[Method: GET, Route: productos]
+in APPPATH\Controllers\Productos.php on line 32.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+DEBUG - 2026-01-02 01:15:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 01:19:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 01:19:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 01:19:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 01:19:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 01:19:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 01:19:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 01:27:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 01:27:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 01:27:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 01:27:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 01:27:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 01:27:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 01:27:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 01:30:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 01:37:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-01-02 01:38:17 --> mysqli_sql_exception: Duplicate entry 'laptop' for key 'codigo' in C:\xampp\htdocs\sistema_ventas_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\sistema_ventas_1\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `pr...', 0)
+#1 C:\xampp\htdocs\sistema_ventas_1\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `pr...')
+#2 C:\xampp\htdocs\sistema_ventas_1\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `pr...')
+#3 C:\xampp\htdocs\sistema_ventas_1\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `pr...', Array, false)
+#4 C:\xampp\htdocs\sistema_ventas_1\system\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\xampp\htdocs\sistema_ventas_1\system\BaseModel.php(838): CodeIgniter\Model->doInsert(Array)
+#6 C:\xampp\htdocs\sistema_ventas_1\system\Model.php(797): CodeIgniter\BaseModel->insert(Array, true)
+#7 C:\xampp\htdocs\sistema_ventas_1\app\Controllers\Productos.php(48): CodeIgniter\Model->insert(Array)
+#8 C:\xampp\htdocs\sistema_ventas_1\system\CodeIgniter.php(933): App\Controllers\Productos->guardar()
+#9 C:\xampp\htdocs\sistema_ventas_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Productos))
+#10 C:\xampp\htdocs\sistema_ventas_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\sistema_ventas_1\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 C:\xampp\htdocs\sistema_ventas_1\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\xampp\htdocs\sistema_ventas_1\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 {main}
+CRITICAL - 2026-01-02 01:38:17 --> CodeIgniter\Database\Exceptions\DatabaseException: Duplicate entry 'laptop' for key 'codigo'
+[Method: POST, Route: productos/guardar]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `productos` (`codigo`, `descripcion`, `stock`, `precio_venta`, `imagen`) VALUES (:codigo:, :descripcion:, :stock:, :precio_venta:, :imagen:)', [...], false)
+ 2 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH\BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH\Controllers\Productos.php(48): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Productos->guardar()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Productos))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-01-02 01:38:17 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Duplicate entry 'laptop' for key 'codigo'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `productos` (`codigo`, `descripcion`, `stock`, `precio_venta`, `imagen`) VALUES (\'laptop\', \'azuz\', \'12\', \'12000\', \'1767317897_e7867cc692d04d7b6f92.jpeg\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `productos` (`codigo`, `descripcion`, `stock`, `precio_venta`, `imagen`) VALUES (\'laptop\', \'azuz\', \'12\', \'12000\', \'1767317897_e7867cc692d04d7b6f92.jpeg\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `productos` (`codigo`, `descripcion`, `stock`, `precio_venta`, `imagen`) VALUES (:codigo:, :descripcion:, :stock:, :precio_venta:, :imagen:)', [...], false)
+ 4 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH\BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH\Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 7 APPPATH\Controllers\Productos.php(48): CodeIgniter\Model->insert([...])
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Productos->guardar()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Productos))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-01-02 01:38:17 --> [Caused by] mysqli_sql_exception: Duplicate entry 'laptop' for key 'codigo'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `productos` (`codigo`, `descripcion`, `stock`, `precio_venta`, `imagen`) VALUES (\'laptop\', \'azuz\', \'12\', \'12000\', \'1767317897_e7867cc692d04d7b6f92.jpeg\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `productos` (`codigo`, `descripcion`, `stock`, `precio_venta`, `imagen`) VALUES (\'laptop\', \'azuz\', \'12\', \'12000\', \'1767317897_e7867cc692d04d7b6f92.jpeg\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `productos` (`codigo`, `descripcion`, `stock`, `precio_venta`, `imagen`) VALUES (\'laptop\', \'azuz\', \'12\', \'12000\', \'1767317897_e7867cc692d04d7b6f92.jpeg\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `productos` (`codigo`, `descripcion`, `stock`, `precio_venta`, `imagen`) VALUES (:codigo:, :descripcion:, :stock:, :precio_venta:, :imagen:)', [...], false)
+ 5 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH\Controllers\Productos.php(48): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Productos->guardar()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Productos))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-01-02 01:44:23 --> mysqli_sql_exception: Duplicate entry 'laptop' for key 'codigo' in C:\xampp\htdocs\sistema_ventas_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\sistema_ventas_1\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `pr...', 0)
+#1 C:\xampp\htdocs\sistema_ventas_1\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `pr...')
+#2 C:\xampp\htdocs\sistema_ventas_1\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `pr...')
+#3 C:\xampp\htdocs\sistema_ventas_1\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `pr...', Array, false)
+#4 C:\xampp\htdocs\sistema_ventas_1\system\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\xampp\htdocs\sistema_ventas_1\system\BaseModel.php(838): CodeIgniter\Model->doInsert(Array)
+#6 C:\xampp\htdocs\sistema_ventas_1\system\Model.php(797): CodeIgniter\BaseModel->insert(Array, true)
+#7 C:\xampp\htdocs\sistema_ventas_1\app\Controllers\Productos.php(44): CodeIgniter\Model->insert(Array)
+#8 C:\xampp\htdocs\sistema_ventas_1\system\CodeIgniter.php(933): App\Controllers\Productos->guardar()
+#9 C:\xampp\htdocs\sistema_ventas_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Productos))
+#10 C:\xampp\htdocs\sistema_ventas_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\sistema_ventas_1\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 C:\xampp\htdocs\sistema_ventas_1\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\xampp\htdocs\sistema_ventas_1\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 {main}
+DEBUG - 2026-01-02 01:44:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 01:44:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 01:44:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 01:45:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 01:45:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 01:45:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 01:45:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 01:45:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 01:45:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 01:45:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 01:45:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 01:45:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 01:45:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 01:45:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 01:46:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 01:46:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 01:46:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 01:47:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 01:47:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 01:47:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 01:47:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 01:47:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 01:47:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 01:47:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 01:47:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 01:47:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 01:48:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 01:50:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 01:50:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 01:50:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 01:50:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 01:51:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 01:51:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 01:51:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 01:52:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 02:02:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 02:03:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 02:04:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 02:04:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 02:05:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 02:06:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 02:08:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 02:11:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-01-02 02:11:47 --> ErrorException: Undefined array key "hoby"
+[Method: GET, Route: usuarios]
+in APPPATH\Views\usuarios\listado.php on line 31.
+ 1 APPPATH\Views\usuarios\listado.php(31): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "hoby"', 'C:\\xampp\\htdocs\\sistema_ventas_1\\app\\Views\\usuarios\\listado.php', 31)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\sistema_ventas_1\\app\\Views\\usuarios\\listado.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('usuarios/listado', [], true)
+ 5 APPPATH\Controllers\Usuarios.php(13): view('usuarios/listado', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Usuarios->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Usuarios))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-01-02 02:12:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 02:14:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-01-02 02:14:34 --> ErrorException: Undefined array key "hoby"
+[Method: GET, Route: usuarios]
+in APPPATH\Views\usuarios\listado.php on line 31.
+ 1 APPPATH\Views\usuarios\listado.php(31): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "hoby"', 'C:\\xampp\\htdocs\\sistema_ventas_1\\app\\Views\\usuarios\\listado.php', 31)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\sistema_ventas_1\\app\\Views\\usuarios\\listado.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('usuarios/listado', [], true)
+ 5 APPPATH\Controllers\Usuarios.php(13): view('usuarios/listado', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Usuarios->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Usuarios))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-01-02 02:16:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 15:55:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 15:55:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 16:00:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 16:00:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 16:00:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 16:00:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 16:00:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 16:00:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 16:00:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 16:12:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 16:12:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 16:12:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 16:12:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 16:12:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 16:12:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 16:13:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 16:13:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 16:13:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 16:13:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 16:13:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 16:13:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 16:13:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 16:13:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 17:08:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 17:08:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 17:08:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 17:08:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 17:08:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 17:09:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 17:09:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 17:18:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 17:18:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 17:18:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 17:18:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 17:18:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 17:18:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 17:18:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 17:18:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 17:24:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 17:25:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 17:28:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 17:28:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 17:29:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 17:29:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 17:29:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 17:29:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 17:29:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 17:29:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 17:30:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 17:34:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 17:34:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 17:34:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 17:34:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 17:34:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 17:34:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 17:34:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-01-02 17:35:05 --> ErrorException: require_once(C:\xampp\htdocs\sistema_ventas_1\app\ThirdParty/fpdf/fpdf.php): Failed to open stream: No such file or directory
+[Method: GET, Route: reportes/pdf]
+in APPPATH\Controllers\Reportes.php on line 5.
+ 1 APPPATH\Controllers\Reportes.php(5): CodeIgniter\Debug\Exceptions->errorHandler(2, 'require_once(C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty/fpdf/fpdf.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\sistema_ventas_1\\app\\Controllers\\Reportes.php', 5)
+ 2 APPPATH\Controllers\Reportes.php(5): require_once()
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(315): include_once('C:\\xampp\\htdocs\\sistema_ventas_1\\app\\Controllers\\Reportes.php')
+ 4 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp\\htdocs\\sistema_ventas_1\\app\\Controllers\\Reportes.php')
+ 5 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Reportes')
+ 6 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Reportes')
+ 7 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\Reportes', true)
+ 8 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-01-02 17:35:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-01-02 17:35:10 --> ErrorException: require_once(C:\xampp\htdocs\sistema_ventas_1\app\ThirdParty/fpdf/fpdf.php): Failed to open stream: No such file or directory
+[Method: GET, Route: reportes/excel]
+in APPPATH\Controllers\Reportes.php on line 5.
+ 1 APPPATH\Controllers\Reportes.php(5): CodeIgniter\Debug\Exceptions->errorHandler(2, 'require_once(C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty/fpdf/fpdf.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\sistema_ventas_1\\app\\Controllers\\Reportes.php', 5)
+ 2 APPPATH\Controllers\Reportes.php(5): require_once()
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(315): include_once('C:\\xampp\\htdocs\\sistema_ventas_1\\app\\Controllers\\Reportes.php')
+ 4 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp\\htdocs\\sistema_ventas_1\\app\\Controllers\\Reportes.php')
+ 5 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Reportes')
+ 6 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Reportes')
+ 7 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\Reportes', true)
+ 8 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-01-02 17:35:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-01-02 17:35:15 --> ErrorException: require_once(C:\xampp\htdocs\sistema_ventas_1\app\ThirdParty/fpdf/fpdf.php): Failed to open stream: No such file or directory
+[Method: GET, Route: reportes/pdf]
+in APPPATH\Controllers\Reportes.php on line 5.
+ 1 APPPATH\Controllers\Reportes.php(5): CodeIgniter\Debug\Exceptions->errorHandler(2, 'require_once(C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty/fpdf/fpdf.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\sistema_ventas_1\\app\\Controllers\\Reportes.php', 5)
+ 2 APPPATH\Controllers\Reportes.php(5): require_once()
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(315): include_once('C:\\xampp\\htdocs\\sistema_ventas_1\\app\\Controllers\\Reportes.php')
+ 4 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp\\htdocs\\sistema_ventas_1\\app\\Controllers\\Reportes.php')
+ 5 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Reportes')
+ 6 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Reportes')
+ 7 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\Reportes', true)
+ 8 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-01-02 17:35:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 17:36:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-01-02 17:36:20 --> ErrorException: require_once(C:\xampp\htdocs\sistema_ventas_1\app\ThirdParty/fpdf/fpdf.php): Failed to open stream: No such file or directory
+[Method: GET, Route: reportes/pdf]
+in APPPATH\Controllers\Reportes.php on line 5.
+ 1 APPPATH\Controllers\Reportes.php(5): CodeIgniter\Debug\Exceptions->errorHandler(2, 'require_once(C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty/fpdf/fpdf.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\sistema_ventas_1\\app\\Controllers\\Reportes.php', 5)
+ 2 APPPATH\Controllers\Reportes.php(5): require_once()
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(315): include_once('C:\\xampp\\htdocs\\sistema_ventas_1\\app\\Controllers\\Reportes.php')
+ 4 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp\\htdocs\\sistema_ventas_1\\app\\Controllers\\Reportes.php')
+ 5 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Reportes')
+ 6 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Reportes')
+ 7 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\Reportes', true)
+ 8 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-01-02 17:36:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-01-02 17:37:40 --> ErrorException: require_once(C:\xampp\htdocs\sistema_ventas_1\app\ThirdParty/fpdf/fpdf.php): Failed to open stream: No such file or directory
+[Method: GET, Route: reportes/pdf]
+in APPPATH\Controllers\Reportes.php on line 5.
+ 1 APPPATH\Controllers\Reportes.php(5): CodeIgniter\Debug\Exceptions->errorHandler(2, 'require_once(C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty/fpdf/fpdf.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\sistema_ventas_1\\app\\Controllers\\Reportes.php', 5)
+ 2 APPPATH\Controllers\Reportes.php(5): require_once()
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(315): include_once('C:\\xampp\\htdocs\\sistema_ventas_1\\app\\Controllers\\Reportes.php')
+ 4 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp\\htdocs\\sistema_ventas_1\\app\\Controllers\\Reportes.php')
+ 5 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Reportes')
+ 6 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Reportes')
+ 7 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\Reportes', true)
+ 8 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-01-02 17:45:23 --> ErrorException: include(C:\xampp\htdocs\sistema_ventas_1\app\ThirdParty\fpdf/font/helveticab.php): Failed to open stream: No such file or directory
+[Method: GET, Route: reportes/pdf]
+in APPPATH\ThirdParty\fpdf\fpdf.php on line 1137.
+ 1 APPPATH\ThirdParty\fpdf\fpdf.php(1137): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty\\fpdf/font/helveticab.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty\\fpdf\\fpdf.php', 1137)
+ 2 APPPATH\ThirdParty\fpdf\fpdf.php(1137): include()
+ 3 APPPATH\ThirdParty\fpdf\fpdf.php(461): FPDF->_loadfont('C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty\\fpdf/font/helveticab.php')
+ 4 APPPATH\ThirdParty\fpdf\fpdf.php(510): FPDF->AddFont('helvetica', 'B')
+ 5 APPPATH\Controllers\Reportes.php(48): FPDF->SetFont('helvetica', 'B', 16)
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Reportes->pdf()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reportes))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-01-02 17:45:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 17:45:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-01-02 17:45:28 --> ErrorException: include(C:\xampp\htdocs\sistema_ventas_1\app\ThirdParty\fpdf/font/helveticab.php): Failed to open stream: No such file or directory
+[Method: GET, Route: reportes/pdf]
+in APPPATH\ThirdParty\fpdf\fpdf.php on line 1137.
+ 1 APPPATH\ThirdParty\fpdf\fpdf.php(1137): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty\\fpdf/font/helveticab.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty\\fpdf\\fpdf.php', 1137)
+ 2 APPPATH\ThirdParty\fpdf\fpdf.php(1137): include()
+ 3 APPPATH\ThirdParty\fpdf\fpdf.php(461): FPDF->_loadfont('C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty\\fpdf/font/helveticab.php')
+ 4 APPPATH\ThirdParty\fpdf\fpdf.php(510): FPDF->AddFont('helvetica', 'B')
+ 5 APPPATH\Controllers\Reportes.php(48): FPDF->SetFont('helvetica', 'B', 16)
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Reportes->pdf()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reportes))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-01-02 17:49:51 --> ParseError: Unclosed '{' on line 36
+[Method: GET, Route: reportes/pdf]
+in APPPATH\Controllers\Reportes.php on line 54.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp\\htdocs\\sistema_ventas_1\\app\\Controllers\\Reportes.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Reportes')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Reportes')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\Reportes', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-01-02 17:50:57 --> ParseError: Unclosed '{' on line 36
+[Method: GET, Route: reportes/pdf]
+in APPPATH\Controllers\Reportes.php on line 54.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp\\htdocs\\sistema_ventas_1\\app\\Controllers\\Reportes.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Reportes')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Reportes')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\Reportes', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-01-02 17:50:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 17:51:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-01-02 17:51:01 --> ParseError: Unclosed '{' on line 36
+[Method: GET, Route: reportes/pdf]
+in APPPATH\Controllers\Reportes.php on line 54.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp\\htdocs\\sistema_ventas_1\\app\\Controllers\\Reportes.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Reportes')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Reportes')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\Reportes', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-01-02 17:52:38 --> ErrorException: include(C:\xampp\htdocs\sistema_ventas_1\app\ThirdParty\fpdf/font/helveticab.php): Failed to open stream: No such file or directory
+[Method: GET, Route: reportes/pdf]
+in APPPATH\ThirdParty\fpdf\fpdf.php on line 1137.
+ 1 APPPATH\ThirdParty\fpdf\fpdf.php(1137): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty\\fpdf/font/helveticab.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty\\fpdf\\fpdf.php', 1137)
+ 2 APPPATH\ThirdParty\fpdf\fpdf.php(1137): include()
+ 3 APPPATH\ThirdParty\fpdf\fpdf.php(461): FPDF->_loadfont('C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty\\fpdf/font/helveticab.php')
+ 4 APPPATH\ThirdParty\fpdf\fpdf.php(510): FPDF->AddFont('helvetica', 'B')
+ 5 APPPATH\Controllers\Reportes.php(47): FPDF->SetFont('helvetica', 'B', 16)
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Reportes->pdf()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reportes))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-01-02 18:26:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 18:26:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-01-02 18:26:41 --> ErrorException: include(C:\xampp\htdocs\sistema_ventas_1\app\ThirdParty\fpdf/font/helveticab.php): Failed to open stream: No such file or directory
+[Method: GET, Route: reportes/pdf]
+in APPPATH\ThirdParty\fpdf\fpdf.php on line 1137.
+ 1 APPPATH\ThirdParty\fpdf\fpdf.php(1137): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty\\fpdf/font/helveticab.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty\\fpdf\\fpdf.php', 1137)
+ 2 APPPATH\ThirdParty\fpdf\fpdf.php(1137): include()
+ 3 APPPATH\ThirdParty\fpdf\fpdf.php(461): FPDF->_loadfont('C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty\\fpdf/font/helveticab.php')
+ 4 APPPATH\ThirdParty\fpdf\fpdf.php(510): FPDF->AddFont('helvetica', 'B')
+ 5 APPPATH\Controllers\Reportes.php(49): FPDF->SetFont('helvetica', 'B', 16)
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Reportes->pdf()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reportes))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-01-02 18:26:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 18:26:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-01-02 18:26:48 --> ErrorException: include(C:\xampp\htdocs\sistema_ventas_1\app\ThirdParty\fpdf/font/helveticab.php): Failed to open stream: No such file or directory
+[Method: GET, Route: reportes/pdf]
+in APPPATH\ThirdParty\fpdf\fpdf.php on line 1137.
+ 1 APPPATH\ThirdParty\fpdf\fpdf.php(1137): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty\\fpdf/font/helveticab.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty\\fpdf\\fpdf.php', 1137)
+ 2 APPPATH\ThirdParty\fpdf\fpdf.php(1137): include()
+ 3 APPPATH\ThirdParty\fpdf\fpdf.php(461): FPDF->_loadfont('C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty\\fpdf/font/helveticab.php')
+ 4 APPPATH\ThirdParty\fpdf\fpdf.php(510): FPDF->AddFont('helvetica', 'B')
+ 5 APPPATH\Controllers\Reportes.php(49): FPDF->SetFont('helvetica', 'B', 16)
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Reportes->pdf()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reportes))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-01-02 18:26:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-01-02 18:26:52 --> [DEPRECATED] Function utf8_decode() is deprecated in APPPATH\Controllers\Reportes.php on line 34.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Reportes->excel()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reportes))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-01-02 18:26:52 --> [DEPRECATED] Function utf8_decode() is deprecated in APPPATH\Controllers\Reportes.php on line 34.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Reportes->excel()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reportes))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-01-02 18:26:52 --> [DEPRECATED] Function utf8_decode() is deprecated in APPPATH\Controllers\Reportes.php on line 34.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Reportes->excel()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reportes))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-01-02 18:26:52 --> [DEPRECATED] Function utf8_decode() is deprecated in APPPATH\Controllers\Reportes.php on line 34.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Reportes->excel()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reportes))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-01-02 18:26:52 --> [DEPRECATED] Function utf8_decode() is deprecated in APPPATH\Controllers\Reportes.php on line 34.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Reportes->excel()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reportes))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-01-02 18:28:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 18:35:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 18:35:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 18:35:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-01-02 18:35:12 --> ErrorException: include(C:\xampp\htdocs\sistema_ventas_1\app\ThirdParty\fpdf/font/helveticab.php): Failed to open stream: No such file or directory
+[Method: GET, Route: reportes/pdf]
+in APPPATH\ThirdParty\fpdf\fpdf.php on line 1137.
+ 1 APPPATH\ThirdParty\fpdf\fpdf.php(1137): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty\\fpdf/font/helveticab.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty\\fpdf\\fpdf.php', 1137)
+ 2 APPPATH\ThirdParty\fpdf\fpdf.php(1137): include()
+ 3 APPPATH\ThirdParty\fpdf\fpdf.php(461): FPDF->_loadfont('C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty\\fpdf/font/helveticab.php')
+ 4 APPPATH\ThirdParty\fpdf\fpdf.php(510): FPDF->AddFont('helvetica', 'B')
+ 5 APPPATH\Controllers\Reportes.php(47): FPDF->SetFont('helvetica', 'B', 14)
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Reportes->pdf()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reportes))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-01-02 18:36:59 --> ErrorException: include(C:\xampp\htdocs\sistema_ventas_1\app\ThirdParty\fpdf/font/helveticab.php): Failed to open stream: No such file or directory
+[Method: GET, Route: reportes/pdf]
+in APPPATH\ThirdParty\fpdf\fpdf.php on line 1137.
+ 1 APPPATH\ThirdParty\fpdf\fpdf.php(1137): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty\\fpdf/font/helveticab.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty\\fpdf\\fpdf.php', 1137)
+ 2 APPPATH\ThirdParty\fpdf\fpdf.php(1137): include()
+ 3 APPPATH\ThirdParty\fpdf\fpdf.php(461): FPDF->_loadfont('C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty\\fpdf/font/helveticab.php')
+ 4 APPPATH\ThirdParty\fpdf\fpdf.php(510): FPDF->AddFont('helvetica', 'B')
+ 5 APPPATH\Controllers\Reportes.php(47): FPDF->SetFont('helvetica', 'B', 14)
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Reportes->pdf()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reportes))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-01-02 18:37:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 18:37:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-01-02 18:37:07 --> ErrorException: include(C:\xampp\htdocs\sistema_ventas_1\app\ThirdParty\fpdf/font/helveticab.php): Failed to open stream: No such file or directory
+[Method: GET, Route: reportes/pdf]
+in APPPATH\ThirdParty\fpdf\fpdf.php on line 1137.
+ 1 APPPATH\ThirdParty\fpdf\fpdf.php(1137): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty\\fpdf/font/helveticab.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty\\fpdf\\fpdf.php', 1137)
+ 2 APPPATH\ThirdParty\fpdf\fpdf.php(1137): include()
+ 3 APPPATH\ThirdParty\fpdf\fpdf.php(461): FPDF->_loadfont('C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty\\fpdf/font/helveticab.php')
+ 4 APPPATH\ThirdParty\fpdf\fpdf.php(510): FPDF->AddFont('helvetica', 'B')
+ 5 APPPATH\Controllers\Reportes.php(47): FPDF->SetFont('helvetica', 'B', 14)
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Reportes->pdf()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reportes))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-01-02 18:37:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 18:41:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-01-02 18:41:04 --> ErrorException: include(C:\xampp\htdocs\sistema_ventas_1\app\ThirdParty\fpdf/font/helveticab.php): Failed to open stream: No such file or directory
+[Method: GET, Route: reportes/pdf]
+in APPPATH\ThirdParty\fpdf\fpdf.php on line 1137.
+ 1 APPPATH\ThirdParty\fpdf\fpdf.php(1137): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty\\fpdf/font/helveticab.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty\\fpdf\\fpdf.php', 1137)
+ 2 APPPATH\ThirdParty\fpdf\fpdf.php(1137): include()
+ 3 APPPATH\ThirdParty\fpdf\fpdf.php(461): FPDF->_loadfont('C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty\\fpdf/font/helveticab.php')
+ 4 APPPATH\ThirdParty\fpdf\fpdf.php(510): FPDF->AddFont('helvetica', 'B')
+ 5 APPPATH\Controllers\Reportes.php(44): FPDF->SetFont('helvetica', 'B', 14)
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Reportes->pdf()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reportes))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-01-02 18:41:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-01-02 18:41:09 --> [DEPRECATED] Function utf8_decode() is deprecated in APPPATH\Controllers\Reportes.php on line 27.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Reportes->excel()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reportes))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-01-02 18:41:09 --> [DEPRECATED] Function utf8_decode() is deprecated in APPPATH\Controllers\Reportes.php on line 27.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Reportes->excel()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reportes))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-01-02 18:41:09 --> [DEPRECATED] Function utf8_decode() is deprecated in APPPATH\Controllers\Reportes.php on line 27.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Reportes->excel()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reportes))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-01-02 18:41:09 --> [DEPRECATED] Function utf8_decode() is deprecated in APPPATH\Controllers\Reportes.php on line 27.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Reportes->excel()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reportes))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-01-02 18:41:09 --> [DEPRECATED] Function utf8_decode() is deprecated in APPPATH\Controllers\Reportes.php on line 27.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Reportes->excel()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reportes))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-01-02 18:42:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-01-02 18:42:08 --> ErrorException: include(C:\xampp\htdocs\sistema_ventas_1\app\ThirdParty\fpdf/font/helveticab.php): Failed to open stream: No such file or directory
+[Method: GET, Route: reportes/pdf]
+in APPPATH\ThirdParty\fpdf\fpdf.php on line 1137.
+ 1 APPPATH\ThirdParty\fpdf\fpdf.php(1137): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty\\fpdf/font/helveticab.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty\\fpdf\\fpdf.php', 1137)
+ 2 APPPATH\ThirdParty\fpdf\fpdf.php(1137): include()
+ 3 APPPATH\ThirdParty\fpdf\fpdf.php(461): FPDF->_loadfont('C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty\\fpdf/font/helveticab.php')
+ 4 APPPATH\ThirdParty\fpdf\fpdf.php(510): FPDF->AddFont('helvetica', 'B')
+ 5 APPPATH\Controllers\Reportes.php(44): FPDF->SetFont('helvetica', 'B', 14)
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Reportes->pdf()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reportes))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-01-02 18:49:03 --> ErrorException: include(C:\xampp\htdocs\sistema_ventas_1\app\ThirdParty\fpdf/font/helveticab.php): Failed to open stream: No such file or directory
+[Method: GET, Route: reportes/pdf]
+in APPPATH\ThirdParty\fpdf\fpdf.php on line 1137.
+ 1 APPPATH\ThirdParty\fpdf\fpdf.php(1137): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty\\fpdf/font/helveticab.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty\\fpdf\\fpdf.php', 1137)
+ 2 APPPATH\ThirdParty\fpdf\fpdf.php(1137): include()
+ 3 APPPATH\ThirdParty\fpdf\fpdf.php(461): FPDF->_loadfont('C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty\\fpdf/font/helveticab.php')
+ 4 APPPATH\ThirdParty\fpdf\fpdf.php(510): FPDF->AddFont('helvetica', 'B')
+ 5 APPPATH\Controllers\Reportes.php(44): FPDF->SetFont('helvetica', 'B', 14)
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Reportes->pdf()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reportes))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-01-02 18:50:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-01-02 18:50:25 --> ErrorException: include(C:\xampp\htdocs\sistema_ventas_1\app\ThirdParty\fpdf/font/helveticab.php): Failed to open stream: No such file or directory
+[Method: GET, Route: reportes/pdf]
+in APPPATH\ThirdParty\fpdf\fpdf.php on line 1137.
+ 1 APPPATH\ThirdParty\fpdf\fpdf.php(1137): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty\\fpdf/font/helveticab.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty\\fpdf\\fpdf.php', 1137)
+ 2 APPPATH\ThirdParty\fpdf\fpdf.php(1137): include()
+ 3 APPPATH\ThirdParty\fpdf\fpdf.php(461): FPDF->_loadfont('C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty\\fpdf/font/helveticab.php')
+ 4 APPPATH\ThirdParty\fpdf\fpdf.php(510): FPDF->AddFont('helvetica', 'B')
+ 5 APPPATH\Controllers\Reportes.php(51): FPDF->SetFont('helvetica', 'B', 14)
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Reportes->pdf()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reportes))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-01-02 18:51:23 --> ErrorException: include(C:\xampp\htdocs\sistema_ventas_1\app\ThirdParty\fpdf/font/helveticab.php): Failed to open stream: No such file or directory
+[Method: GET, Route: reportes/pdf]
+in APPPATH\ThirdParty\fpdf\fpdf.php on line 1137.
+ 1 APPPATH\ThirdParty\fpdf\fpdf.php(1137): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty\\fpdf/font/helveticab.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty\\fpdf\\fpdf.php', 1137)
+ 2 APPPATH\ThirdParty\fpdf\fpdf.php(1137): include()
+ 3 APPPATH\ThirdParty\fpdf\fpdf.php(461): FPDF->_loadfont('C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty\\fpdf/font/helveticab.php')
+ 4 APPPATH\ThirdParty\fpdf\fpdf.php(510): FPDF->AddFont('helvetica', 'B')
+ 5 APPPATH\Controllers\Reportes.php(57): FPDF->SetFont('helvetica', 'B', 14)
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Reportes->pdf()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reportes))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-01-02 18:51:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-01-02 18:51:27 --> ErrorException: include(C:\xampp\htdocs\sistema_ventas_1\app\ThirdParty\fpdf/font/helveticab.php): Failed to open stream: No such file or directory
+[Method: GET, Route: reportes/pdf]
+in APPPATH\ThirdParty\fpdf\fpdf.php on line 1137.
+ 1 APPPATH\ThirdParty\fpdf\fpdf.php(1137): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty\\fpdf/font/helveticab.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty\\fpdf\\fpdf.php', 1137)
+ 2 APPPATH\ThirdParty\fpdf\fpdf.php(1137): include()
+ 3 APPPATH\ThirdParty\fpdf\fpdf.php(461): FPDF->_loadfont('C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty\\fpdf/font/helveticab.php')
+ 4 APPPATH\ThirdParty\fpdf\fpdf.php(510): FPDF->AddFont('helvetica', 'B')
+ 5 APPPATH\Controllers\Reportes.php(57): FPDF->SetFont('helvetica', 'B', 14)
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Reportes->pdf()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reportes))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-01-02 18:51:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-01-02 18:51:55 --> ErrorException: include(C:\xampp\htdocs\sistema_ventas_1\app\ThirdParty\fpdf/font/helveticab.php): Failed to open stream: No such file or directory
+[Method: GET, Route: reportes/pdf]
+in APPPATH\ThirdParty\fpdf\fpdf.php on line 1137.
+ 1 APPPATH\ThirdParty\fpdf\fpdf.php(1137): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty\\fpdf/font/helveticab.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty\\fpdf\\fpdf.php', 1137)
+ 2 APPPATH\ThirdParty\fpdf\fpdf.php(1137): include()
+ 3 APPPATH\ThirdParty\fpdf\fpdf.php(461): FPDF->_loadfont('C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty\\fpdf/font/helveticab.php')
+ 4 APPPATH\ThirdParty\fpdf\fpdf.php(510): FPDF->AddFont('helvetica', 'B')
+ 5 APPPATH\Controllers\Reportes.php(57): FPDF->SetFont('helvetica', 'B', 14)
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Reportes->pdf()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reportes))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-01-02 18:53:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-01-02 18:53:46 --> [DEPRECATED] Function utf8_decode() is deprecated in APPPATH\Controllers\Reportes.php on line 29.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Reportes->excel()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reportes))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-01-02 18:53:46 --> [DEPRECATED] Function utf8_decode() is deprecated in APPPATH\Controllers\Reportes.php on line 29.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Reportes->excel()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reportes))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-01-02 18:53:46 --> [DEPRECATED] Function utf8_decode() is deprecated in APPPATH\Controllers\Reportes.php on line 29.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Reportes->excel()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reportes))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-01-02 18:53:46 --> [DEPRECATED] Function utf8_decode() is deprecated in APPPATH\Controllers\Reportes.php on line 29.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Reportes->excel()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reportes))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-01-02 18:53:46 --> [DEPRECATED] Function utf8_decode() is deprecated in APPPATH\Controllers\Reportes.php on line 29.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Reportes->excel()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reportes))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-01-02 18:53:49 --> ErrorException: include(C:\xampp\htdocs\sistema_ventas_1\app\ThirdParty\fpdf/font/helveticab.php): Failed to open stream: No such file or directory
+[Method: GET, Route: reportes/pdf]
+in APPPATH\ThirdParty\fpdf\fpdf.php on line 1137.
+ 1 APPPATH\ThirdParty\fpdf\fpdf.php(1137): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty\\fpdf/font/helveticab.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty\\fpdf\\fpdf.php', 1137)
+ 2 APPPATH\ThirdParty\fpdf\fpdf.php(1137): include()
+ 3 APPPATH\ThirdParty\fpdf\fpdf.php(461): FPDF->_loadfont('C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty\\fpdf/font/helveticab.php')
+ 4 APPPATH\ThirdParty\fpdf\fpdf.php(510): FPDF->AddFont('helvetica', 'B')
+ 5 APPPATH\Controllers\Reportes.php(57): FPDF->SetFont('helvetica', 'B', 14)
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Reportes->pdf()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reportes))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-01-02 18:54:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-01-02 18:54:10 --> ErrorException: include(C:\xampp\htdocs\sistema_ventas_1\app\ThirdParty\fpdf/font/helveticab.php): Failed to open stream: No such file or directory
+[Method: GET, Route: reportes/pdf]
+in APPPATH\ThirdParty\fpdf\fpdf.php on line 1137.
+ 1 APPPATH\ThirdParty\fpdf\fpdf.php(1137): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty\\fpdf/font/helveticab.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty\\fpdf\\fpdf.php', 1137)
+ 2 APPPATH\ThirdParty\fpdf\fpdf.php(1137): include()
+ 3 APPPATH\ThirdParty\fpdf\fpdf.php(461): FPDF->_loadfont('C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty\\fpdf/font/helveticab.php')
+ 4 APPPATH\ThirdParty\fpdf\fpdf.php(510): FPDF->AddFont('helvetica', 'B')
+ 5 APPPATH\Controllers\Reportes.php(31): FPDF->SetFont('helvetica', 'B', 14)
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Reportes->pdf()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reportes))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-01-02 18:55:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-01-02 18:55:18 --> ErrorException: include(C:\xampp\htdocs\sistema_ventas_1\app\ThirdParty/fpdf/font/courierb.php): Failed to open stream: No such file or directory
+[Method: GET, Route: reportes/pdf]
+in APPPATH\ThirdParty\fpdf\fpdf.php on line 1137.
+ 1 APPPATH\ThirdParty\fpdf\fpdf.php(1137): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty/fpdf/font/courierb.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty\\fpdf\\fpdf.php', 1137)
+ 2 APPPATH\ThirdParty\fpdf\fpdf.php(1137): include()
+ 3 APPPATH\ThirdParty\fpdf\fpdf.php(461): FPDF->_loadfont('C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty/fpdf/font/courierb.php')
+ 4 APPPATH\ThirdParty\fpdf\fpdf.php(510): FPDF->AddFont('courier', 'B')
+ 5 APPPATH\Controllers\Reportes.php(30): FPDF->SetFont('courier', 'B', 16)
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Reportes->pdf()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reportes))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-01-02 18:56:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-01-02 18:56:05 --> [DEPRECATED] Function utf8_decode() is deprecated in APPPATH\Controllers\Reportes.php on line 49.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Reportes->excel()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reportes))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-01-02 18:56:05 --> [DEPRECATED] Function utf8_decode() is deprecated in APPPATH\Controllers\Reportes.php on line 49.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Reportes->excel()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reportes))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-01-02 18:56:05 --> [DEPRECATED] Function utf8_decode() is deprecated in APPPATH\Controllers\Reportes.php on line 49.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Reportes->excel()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reportes))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-01-02 18:56:05 --> [DEPRECATED] Function utf8_decode() is deprecated in APPPATH\Controllers\Reportes.php on line 49.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Reportes->excel()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reportes))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-01-02 18:56:05 --> [DEPRECATED] Function utf8_decode() is deprecated in APPPATH\Controllers\Reportes.php on line 49.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Reportes->excel()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reportes))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-01-02 18:56:09 --> [DEPRECATED] Function utf8_decode() is deprecated in APPPATH\Controllers\Reportes.php on line 25.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Reportes->pdf()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reportes))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-01-02 18:56:09 --> [DEPRECATED] Function utf8_decode() is deprecated in APPPATH\Controllers\Reportes.php on line 25.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Reportes->pdf()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reportes))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-01-02 18:56:09 --> [DEPRECATED] Function utf8_decode() is deprecated in APPPATH\Controllers\Reportes.php on line 25.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Reportes->pdf()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reportes))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-01-02 18:56:09 --> [DEPRECATED] Function utf8_decode() is deprecated in APPPATH\Controllers\Reportes.php on line 25.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Reportes->pdf()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reportes))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-01-02 18:56:09 --> [DEPRECATED] Function utf8_decode() is deprecated in APPPATH\Controllers\Reportes.php on line 25.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Reportes->pdf()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reportes))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-01-02 18:56:12 --> [DEPRECATED] Function utf8_decode() is deprecated in APPPATH\Controllers\Reportes.php on line 25.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Reportes->pdf()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reportes))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-01-02 18:56:12 --> [DEPRECATED] Function utf8_decode() is deprecated in APPPATH\Controllers\Reportes.php on line 25.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Reportes->pdf()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reportes))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-01-02 18:56:12 --> [DEPRECATED] Function utf8_decode() is deprecated in APPPATH\Controllers\Reportes.php on line 25.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Reportes->pdf()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reportes))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-01-02 18:56:12 --> [DEPRECATED] Function utf8_decode() is deprecated in APPPATH\Controllers\Reportes.php on line 25.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Reportes->pdf()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reportes))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-01-02 18:56:12 --> [DEPRECATED] Function utf8_decode() is deprecated in APPPATH\Controllers\Reportes.php on line 25.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Reportes->pdf()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reportes))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-01-02 18:56:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 18:57:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-01-02 18:57:33 --> ErrorException: include(C:\xampp\htdocs\sistema_ventas_1\app\ThirdParty/fpdf/font/helveticab.php): Failed to open stream: No such file or directory
+[Method: GET, Route: reportes/pdf]
+in APPPATH\ThirdParty\fpdf\fpdf.php on line 1137.
+ 1 APPPATH\ThirdParty\fpdf\fpdf.php(1137): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty/fpdf/font/helveticab.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty\\fpdf\\fpdf.php', 1137)
+ 2 APPPATH\ThirdParty\fpdf\fpdf.php(1137): include()
+ 3 APPPATH\ThirdParty\fpdf\fpdf.php(461): FPDF->_loadfont('C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty/fpdf/font/helveticab.php')
+ 4 APPPATH\ThirdParty\fpdf\fpdf.php(510): FPDF->AddFont('helvetica', 'B')
+ 5 APPPATH\Controllers\Reportes.php(30): FPDF->SetFont('helvetica', 'B', 14)
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Reportes->pdf()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reportes))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-01-02 18:58:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-01-02 18:58:47 --> ErrorException: include(C:\xampp\htdocs\sistema_ventas_1\app\ThirdParty\fpdf/font/courierb.php): Failed to open stream: No such file or directory
+[Method: GET, Route: reportes/pdf]
+in APPPATH\ThirdParty\fpdf\fpdf.php on line 1137.
+ 1 APPPATH\ThirdParty\fpdf\fpdf.php(1137): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty\\fpdf/font/courierb.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty\\fpdf\\fpdf.php', 1137)
+ 2 APPPATH\ThirdParty\fpdf\fpdf.php(1137): include()
+ 3 APPPATH\ThirdParty\fpdf\fpdf.php(461): FPDF->_loadfont('C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty\\fpdf/font/courierb.php')
+ 4 APPPATH\ThirdParty\fpdf\fpdf.php(510): FPDF->AddFont('courier', 'B')
+ 5 APPPATH\Controllers\Reportes.php(31): FPDF->SetFont('courier', 'B', 14)
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Reportes->pdf()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reportes))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-01-02 18:58:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-01-02 18:59:18 --> ErrorException: include(C:\xampp\htdocs\sistema_ventas_1\app\ThirdParty\fpdf/font/courierb.php): Failed to open stream: No such file or directory
+[Method: GET, Route: reportes/pdf]
+in APPPATH\ThirdParty\fpdf\fpdf.php on line 1137.
+ 1 APPPATH\ThirdParty\fpdf\fpdf.php(1137): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty\\fpdf/font/courierb.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty\\fpdf\\fpdf.php', 1137)
+ 2 APPPATH\ThirdParty\fpdf\fpdf.php(1137): include()
+ 3 APPPATH\ThirdParty\fpdf\fpdf.php(461): FPDF->_loadfont('C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty\\fpdf/font/courierb.php')
+ 4 APPPATH\ThirdParty\fpdf\fpdf.php(510): FPDF->AddFont('courier', 'B')
+ 5 APPPATH\Controllers\Reportes.php(31): FPDF->SetFont('courier', 'B', 14)
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Reportes->pdf()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reportes))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-01-02 18:59:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 19:01:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-01-02 19:01:55 --> ErrorException: include(C:\xampp\htdocs\sistema_ventas_1\app\ThirdParty\fpdf/font/courierb.php): Failed to open stream: No such file or directory
+[Method: GET, Route: reportes/pdf]
+in APPPATH\ThirdParty\fpdf\fpdf.php on line 1137.
+ 1 APPPATH\ThirdParty\fpdf\fpdf.php(1137): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty\\fpdf/font/courierb.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty\\fpdf\\fpdf.php', 1137)
+ 2 APPPATH\ThirdParty\fpdf\fpdf.php(1137): include()
+ 3 APPPATH\ThirdParty\fpdf\fpdf.php(461): FPDF->_loadfont('C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty\\fpdf/font/courierb.php')
+ 4 APPPATH\ThirdParty\fpdf\fpdf.php(510): FPDF->AddFont('courier', 'B')
+ 5 APPPATH\Controllers\Reportes.php(26): FPDF->SetFont('courier', 'B', 14)
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Reportes->pdf()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reportes))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-01-02 19:04:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-01-02 19:04:04 --> [DEPRECATED] Function utf8_decode() is deprecated in APPPATH\Controllers\Reportes.php on line 73.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Reportes->excel()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reportes))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-01-02 19:04:04 --> [DEPRECATED] Function utf8_decode() is deprecated in APPPATH\Controllers\Reportes.php on line 73.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Reportes->excel()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reportes))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-01-02 19:04:04 --> [DEPRECATED] Function utf8_decode() is deprecated in APPPATH\Controllers\Reportes.php on line 73.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Reportes->excel()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reportes))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-01-02 19:04:04 --> [DEPRECATED] Function utf8_decode() is deprecated in APPPATH\Controllers\Reportes.php on line 73.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Reportes->excel()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reportes))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-01-02 19:04:04 --> [DEPRECATED] Function utf8_decode() is deprecated in APPPATH\Controllers\Reportes.php on line 73.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Reportes->excel()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reportes))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-01-02 19:04:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 19:04:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 19:04:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 19:04:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 19:04:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 19:04:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 19:04:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 19:04:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-01-02 19:04:56 --> ErrorException: include(C:\xampp\htdocs\sistema_ventas_1\app\ThirdParty\fpdf/font/courierb.php): Failed to open stream: No such file or directory
+[Method: GET, Route: reportes/pdf]
+in APPPATH\ThirdParty\fpdf\fpdf.php on line 1137.
+ 1 APPPATH\ThirdParty\fpdf\fpdf.php(1137): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty\\fpdf/font/courierb.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty\\fpdf\\fpdf.php', 1137)
+ 2 APPPATH\ThirdParty\fpdf\fpdf.php(1137): include()
+ 3 APPPATH\ThirdParty\fpdf\fpdf.php(461): FPDF->_loadfont('C:\\xampp\\htdocs\\sistema_ventas_1\\app\\ThirdParty\\fpdf/font/courierb.php')
+ 4 APPPATH\ThirdParty\fpdf\fpdf.php(510): FPDF->AddFont('courier', 'B')
+ 5 APPPATH\Controllers\Reportes.php(26): FPDF->SetFont('courier', 'B', 14)
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Reportes->pdf()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reportes))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-01-02 19:07:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 19:07:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 19:07:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 19:07:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 19:07:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 19:07:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 19:07:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 19:07:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 19:07:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 19:08:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 19:08:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 19:08:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 19:08:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-02 19:08:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
